@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Incredible Indian Heritage — Home</title>
+  <!-- Google Font (will load if internet available) -->
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;700&family=Montserrat:wght@300;600&display=swap" rel="stylesheet">
+  <style>
+    /* ========== CSS RESET (small) ========== */
+    *{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%}
+
+    /* ========== VARIABLES ========== */
+    :root{
+      --bg:#f9f5f0;          /* soft cream */
+      --accent:#8b3a3a;      /* deep maroon */
+      --gold:#d6b45c;        /* gold highlight */
+      --muted:#6b6b6b;       /* grey text */
+      --maxw:1100px;
+      --radius:14px;
+      --blur:6px;
+      --card-gap:20px;
+    }
+
+    body{
+      background:var(--bg);
+      color:#222;
+      font-family:Montserrat,system-ui,Arial,sans-serif;
+      line-height:1.45;
+      -webkit-font-smoothing:antialiased;
+      padding-bottom:60px; /* space for footer */
+    }
+
+    /* ======= SITE WRAPPER ======= */
+    .container{
+      max-width:var(--maxw);
+      margin:0 auto;
+      padding:28px;
+    }
+
+    /* ======= HEADER / NAV ======= */
+    header{
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      gap:18px;
+      padding:12px 0;
+    }
+    .brand{
+      display:flex;align-items:center;gap:12px;text-decoration:none;color:inherit
+    }
+    .brand .logo{
+      width:52px;height:52px;border-radius:10px;background:linear-gradient(135deg,var(--accent),var(--gold));
+      box-shadow:0 6px 18px rgba(139,58,58,0.17);
+      display:flex;align-items:center;justify-content:center;color:white;font-weight:700;font-family:Merriweather,serif
+    }
+    nav ul{list-style:none;display:flex;gap:18px}
+    nav a{color:var(--muted);text-decoration:none;padding:8px 12px;border-radius:10px;font-weight:600}
+    nav a:hover{color:var(--accent);box-shadow:0 6px 18px rgba(139,58,58,0.06);transform:translateY(-3px)}
+
+    /* ======= HERO ======= */
+    .hero{
+      margin-top:18px;
+      background-image:url('https://images.unsplash.com/photo-1549880338-65ddcdfd017b?q=80&w=1600&auto=format&fit=crop');
+      background-size:cover;background-position:center;border-radius:var(--radius);overflow:hidden;position:relative;height:420px;
+      box-shadow:0 12px 40px rgba(0,0,0,0.12);
+    }
+    .hero::before{ /* dark overlay */
+      content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,3,3,0.15),rgba(3,3,3,0.35));backdrop-filter:blur(var(--blur));
+    }
+    .hero-inner{position:relative;z-index:2;height:100%;display:flex;align-items:flex-end}
+    .hero-content{padding:36px;color:white}
+    .hero h1{font-family:Merriweather,serif;font-size:36px;margin-bottom:6px}
+    .hero p{font-size:16px;opacity:0.95}
+    .cta{display:inline-block;margin-top:12px;background:var(--gold);color:#111;padding:10px 16px;border-radius:10px;font-weight:700;text-decoration:none}
+
+    /* ======= CARD GRID (preview of monuments) ======= */
+    .card-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--card-gap);margin-top:22px}
+    .card{background:white;border-radius:12px;padding:14px;box-shadow:0 8px 24px rgba(35,32,32,0.06);overflow:hidden;transition:transform .28s ease,box-shadow .28s ease}
+    .card img{width:100%;height:160px;object-fit:cover;border-radius:10px}
+    .card h3{margin-top:10px;font-size:18px;color:var(--accent);font-family:Merriweather,serif}
+    .card p{font-size:14px;color:var(--muted);margin-top:8px}
+    .card:hover{transform:translateY(-8px);box-shadow:0 22px 60px rgba(33,33,33,0.12)}
+
+    /* ======= TIMELINE PREVIEW ======= */
+    .timeline-preview{margin-top:26px;padding:16px;border-radius:12px;background:linear-gradient(180deg,#fff, #fffbf5);box-shadow:0 8px 20px rgba(0,0,0,0.04);display:flex;gap:18px}
+    .timeline-preview .dot{width:12px;height:12px;border-radius:50%;background:var(--accent);margin-top:6px}
+
+    /* ======= FOOTER ======= */
+    footer{position:fixed;left:0;right:0;bottom:0;background:rgba(255,255,255,0.95);backdrop-filter:blur(4px);box-shadow:0 -6px 20px rgba(0,0,0,0.05)}
+    footer .container{display:flex;align-items:center;justify-content:space-between;padding:12px 28px}
+    footer small{color:var(--muted)}
+
+    /* ======= RESPONSIVE ======= */
+    @media (max-width:900px){
+      .card-grid{grid-template-columns:repeat(2,1fr)}
+      .hero{height:340px}
+    }
+    @media (max-width:600px){
+      nav ul{display:none}
+      header{gap:8px}
+      .card-grid{grid-template-columns:1fr}
+      .hero{height:280px}
+      .hero h1{font-size:26px}
+    }
+  </style>
+</head>
+<body>
+  <header class="container">
+    <a class="brand" href="index.html">
+      <div class="logo">IH</div>
+      <div>
+        <div style="font-family:Merriweather,serif;font-weight:700">Incredible Indian Heritage</div>
+        <div style="font-size:12px;color:var(--muted)">Explore. Learn. Preserve.</div>
+      </div>
+    </a>
+
+    <nav>
+      <ul>
+        <li><a href="places.html">Places</a></li>
+        <li><a href="culture.html">Culture</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="timeline.html">Timeline</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container" role="main">
+    <!-- HERO -->
+    <section class="hero" aria-label="Hero: Taj Mahal">
+      <div class="hero-inner">
+        <div class="hero-content">
+          <h1>Discover India's Living History</h1>
+          <p>From ancient empires to royal palaces — a visual tour of monuments, traditions, and timeless stories.</p>
+          <a class="cta" href="places.html">Explore Monuments</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUICK CARDS -->
+    <section class="card-grid" aria-label="featured monuments">
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1505765054479-8f7cf8b7d4a2?q=80&w=1200&auto=format&fit=crop" alt="Taj Mahal">
+        <h3>Taj Mahal — Agra</h3>
+        <p>Built in the 17th century, the Taj Mahal is a UNESCO World Heritage site and a symbol of love.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1526779259210-7b0e6f6b9d8b?q=80&w=1200&auto=format&fit=crop" alt="Qutub Minar">
+        <h3>Qutub Minar — Delhi</h3>
+        <p>A towering relic of medieval architecture, with intricate carvings and historical significance.</p>
+      </article>
+
+      <article class="card">
+        <img src="https://images.unsplash.com/photo-1474920140923-1aa6b2d7be4f?q=80&w=1200&auto=format&fit=crop" alt="Hampi Ruins">
+        <h3>Hampi — Karnataka</h3>
+        <p>Ancient ruins of the Vijayanagara Empire — a landscape of stone temples and boulder-strewn terrain.</p>
+      </article>
+    </section>
+
+    <!-- TIMELINE PREVIEW -->
+    <section class="timeline-preview" aria-label="history timeline preview">
+      <div style="flex:1">
+        <strong>From Indus Valley to Independence</strong>
+        <p style="color:var(--muted);margin-top:6px">A concise timeline that traces major periods — ancient, medieval, colonial, and modern India.</p>
+      </div>
+      <div style="width:220px;display:flex;flex-direction:column;gap:12px">
+        <div style="display:flex;gap:10px;align-items:flex-start"><div class="dot"></div><div><small style="font-weight:700">Ancient</small><div style="font-size:13px;color:var(--muted)">Indus Valley, Mauryas</div></div></div>
+        <div style="display:flex;gap:10px;align-items:flex-start"><div class="dot"></div><div><small style="font-weight:700">Medieval</small><div style="font-size:13px;color:var(--muted)">Mughals, Regional Kingdoms</div></div></div>
+        <div style="display:flex;gap:10px;align-items:flex-start"><div class="dot"></div><div><small style="font-weight:700">Colonial</small><div style="font-size:13px;color:var(--muted)">British Rule</div></div></div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <small>&copy; 2025 Incredible Indian Heritage — Created for Application Development Practices</small>
+      <div style="display:flex;gap:14px;color:var(--muted)"><a href="#">Facebook</a><a href="#">Instagram</a><a href="#">Twitter</a></div>
+    </div>
+  </footer>
+</body>
+</html>
